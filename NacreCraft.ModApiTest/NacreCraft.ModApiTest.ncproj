@@ -1,0 +1,9 @@
+<ncproj version="1">
+  <Build Nullable="true" ImplicitUsings="true" DependsOnModApi="false" />
+  <References>
+    <File Include="..\NacreCraft.ModApi\Build\out\NacreCraft.ModApi.dll" />
+  </References>
+  <EmbeddedResources>
+    <Resource Include="Pack\data\ncmod_probe\recipe\staged_pack_probe.json" LogicalName="data/ncmod_probe/recipe/staged_pack_probe.json" />
+  </EmbeddedResources>
+</ncproj>

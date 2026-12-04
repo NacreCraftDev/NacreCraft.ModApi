@@ -1,0 +1,19 @@
+{
+  "id": "NacreCraft.ModApiTest",
+  "version": "0.1.0",
+  "name": "NacreCraft.ModApiTest",
+  "description": "Rewrite this line; it shows up on the mods page",
+  "authors": [],
+  "contributors": [],
+  "license": "MIT",
+  "contact": {
+    "homepage": "",
+    "sources": "",
+    "issues": ""
+  },
+  "environment": "both",
+  "entry": "NacreCraft.ModApiTest.ModEntry",
+  "depends": {},
+  "hooks": [],
+  "icon": "icon.png"
+}
